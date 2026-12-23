@@ -1,4 +1,112 @@
 window.SITE_DATA = {"publications":[{
+  "id": 115,
+  "title": "LiFi: LiDAR Generation from Multi-View Images via Geometric and Semantic Collaborative Guidance",
+  "authors": "Sizhuo Zhou, Xiaosong Jia, Fanrui Zhang, Qifeng Li, Junjie Li, Zirui Wang, Yukang Feng, Yu Hong, Shaofeng Zhang, Wenlong Liao, Tao He, Juyong Zhang, Junchi Yan",
+  "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026.",
+  "year": 2026,
+  "image": "assets/publications/LiFi.webp",
+  "links": [
+    {
+      "label": "NeurIPS",
+      "href": "https://neurips.cc/virtual/2026/poster/154275"
+    },
+    {
+      "label": "arXiv",
+      "href": "https://arxiv.org/abs/2610.19786"
+    }
+  ]
+},
+{
+  "id": 116,
+  "title": "GeoTopoBRep: Geometry-Aware Multi-View Reconstruction of Editable CAD B-reps",
+  "authors": "Chumeng Niu, Pengxiang Wang, Yudong Guo, Juyong Zhang",
+  "venue": "Pacific Graphics 2026, Conference Paper, 1–12.",
+  "year": 2026,
+  "image": "assets/publications/GeoTopoBRep.webp",
+  "links": [
+    {
+      "label": "DOI",
+      "href": "https://doi.org/10.2312/pg.20261052"
+    },
+    {
+      "label": "Paper",
+      "href": "https://diglib.eg.org/items/acb3f688-fb12-4054-82b2-171d167ab44f"
+    }
+  ]
+},
+{
+  "id": 120,
+  "title": "GS²: Gradient-Shaped Gaussian Hybrids for Entropy-Modeled 3DGS Compression",
+  "authors": "Chubang Liang, Jiahao Zhang, Juyong Zhang",
+  "venue": "Pacific Graphics 2026, Conference Paper, 1–15.",
+  "year": 2026,
+  "image": "assets/publications/GS2.webp",
+  "links": [
+    {
+      "label": "DOI",
+      "href": "https://doi.org/10.2312/pg.20261055"
+    },
+    {
+      "label": "Paper",
+      "href": "https://diglib.eg.org/items/d3d3964a-2695-4094-a27d-957144bebd34"
+    }
+  ]
+},
+{
+  "id": 117,
+  "title": "Channel Knowledge Map Construction: Recent Advances and Open Challenges",
+  "authors": "Zixiang Ren, Juncong Zhou, Jie Xu, Ling Qiu, Yong Zeng, Han Hu, Juyong Zhang, Rui Zhang",
+  "venue": "IEEE Wireless Communications, 33(6), 173–179, 2026.",
+  "year": 2026,
+  "image": "assets/publications/ChannelKnowledgeMap.webp",
+  "links": [
+    {
+      "label": "DOI",
+      "href": "https://doi.org/10.1109/MWC.2026.3668205"
+    },
+    {
+      "label": "arXiv",
+      "href": "https://arxiv.org/abs/2511.04944"
+    }
+  ]
+},
+{
+  "id": 118,
+  "title": "Federated 3-D Gaussian Splatting for Large-Scale Scene Reconstruction at Wireless Edge",
+  "authors": "Guanlin Wu, Chao Hu, Pu Chen, Juyong Zhang, Han Hu, Shuguang Cui, Jie Xu",
+  "venue": "IEEE Journal on Selected Areas in Communications (JSAC), 44, 5920–5936, 2026.",
+  "year": 2026,
+  "image": "assets/publications/Federated3DGS.webp",
+  "links": [
+    {
+      "label": "DOI",
+      "href": "https://doi.org/10.1109/JSAC.2026.3740369"
+    },
+    {
+      "label": "arXiv",
+      "href": "https://arxiv.org/abs/2609.32177"
+    }
+  ]
+},
+{
+  "id": 119,
+  "title": "6D Channel Knowledge Map Construction via Bidirectional Wireless Gaussian Splatting",
+  "authors": "Juncong Zhou, Chao Hu, Guanlin Wu, Zixiang Ren, Han Hu, Juyong Zhang, Rui Zhang, Jie Xu",
+  "venue": "IEEE Transactions on Wireless Communications (TWC), 25, 24636–24653, 2026.",
+  "year": 2026,
+  "image": "assets/publications/BiWGS.webp",
+  "links": [
+    {
+      "label": "DOI",
+      "href": "https://doi.org/10.1109/TWC.2026.3740147"
+    },
+    {
+      "label": "arXiv",
+      "href": "https://arxiv.org/abs/2510.26166"
+    }
+  ]
+},
+{
   "id": 113,
   "title": "Single Camera based Simulation and Try-on Ready Avatar Modeling",
   "authors": "Honghu Chen*, Bo Peng*, Jun Xiang, Jingtao Zhou, Xujing Chen, Juyong Zhang",
